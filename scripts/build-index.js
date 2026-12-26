@@ -158,6 +158,8 @@ function render(pages) {
 <title>Answer me with HTML 画廊</title>
 <meta name="description" content="用 Answer me with HTML 生成的单页 HTML 解释页合集。">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" href="https://cdn.jsdelivr.net/fontsource/fonts/geist@5.2.5/files/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
